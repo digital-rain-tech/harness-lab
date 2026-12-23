@@ -8,7 +8,7 @@ This is a **read-only research repository** for analyzing Claude Code's architec
 
 ## Key Constraint
 
-`types/message.ts` is **missing** from the source (imported by 184+ files but not present). Many type references to `Message`, `UserMessage`, `AssistantMessage`, etc. will be unresolved. Keep this in mind when tracing code paths.
+`src/types/message.ts` is **missing** from the source (imported by 184+ files but not present). Many type references to `Message`, `UserMessage`, `AssistantMessage`, etc. will be unresolved. Keep this in mind when tracing code paths.
 
 ## Architecture Overview
 
